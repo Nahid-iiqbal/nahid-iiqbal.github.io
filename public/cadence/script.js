@@ -1,9 +1,9 @@
 // ============================================================================
-// LINKS CONFIG — edit these two lines with your GitHub repo & APK release URL
+// LINKS CONFIG — leave apkDownloadUrl blank to use the latest GitHub release APK
 // ============================================================================
 const CONFIG = {
   githubUrl: 'https://github.com/Nahid-iiqbal/Cadence',
-  apkDownloadUrl: 'https://github.com/Nahid-iiqbal/Cadence/releases/download/v1.0.1/app-v1.0.1.apk',
+  apkDownloadUrl: '',
 };
 
 (() => {
