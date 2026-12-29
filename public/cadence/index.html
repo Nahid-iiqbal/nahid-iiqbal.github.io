@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#C43E1A" />
+  <meta name="description"
+    content="Download Cadence — a calmer, local-first weekly task planner for students with routines, CT tracking, analytics, and an Android home-screen widget." />
+  <title>Cadence — Download for Android</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Patrick+Hand&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    try {
+      if (localStorage.getItem('cadence_site_theme') === 'light') {
+        document.documentElement.classList.remove('dark');
+      }
+    } catch (e) { }
+  </script>
+</head>
+
+<body class="graph-paper-bg">
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Cadence home">
+        <span class="brand-mark-wrap">
+          <img class="brand-mark logo-light" src="assets/cadence_logo.jpg" alt="" width="32" height="32" />
+          <img class="brand-mark logo-dark" src="assets/cadence_logo_dark.jpg" alt="" width="32" height="32" />
+        </span>
+        <span class="brand-name">Cadence</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#preview">Preview</a>
+        <a href="#install">Install</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle light and dark theme"
+          title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <a class="icon-btn" data-github-link href="https://github.com/Nahid-iiqbal/Cadence" target="_blank"
+          rel="noopener noreferrer" aria-label="GitHub repository" title="Open GitHub repository">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z">
+            </path>
+          </svg>
+        </a>
+        <a class="btn btn-primary btn-sm" data-download-link
+          href="https://github.com/Nahid-iiqbal/Cadence/releases/download/v1.0.0/Cadence-v1.0.0.apk"
+          download="Cadence-v1.0.0.apk" rel="noopener">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Get APK</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+
+          <h1 class="hero-title">
+            A calmer way to plan the week and protect focus.
+          </h1>
+
+          <p class="hero-lead">
+            Cadence brings weekly tasks, recurring class routines, class-test tracking, and progress insights into one
+            quiet workspace — complete with a native Android home-screen widget and local reminders.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-primary btn-lg" data-download-link
+              href="https://github.com/Nahid-iiqbal/Cadence/releases/download/v1.0.0/Cadence-v1.0.0.apk"
+              download="Cadence-v1.0.0.apk" rel="noopener">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Android APK</span>
+              <span class="btn-meta" data-apk-size>6.45 MB</span>
+            </a>
+            <a class="btn btn-secondary btn-lg" data-github-link href="https://github.com/Nahid-iiqbal/Cadence"
+              target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z">
+                </path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+
+          <ul class="hero-specs" aria-label="App highlights">
+            <li>
+              <span class="spec-label">VERSION</span>
+              <span class="spec-value" data-apk-version>1.0.0</span>
+            </li>
+            <li>
+              <span class="spec-label">ACCOUNTS</span>
+              <span class="spec-value">None required</span>
+            </li>
+            <li>
+              <span class="spec-label">STORAGE</span>
+              <span class="spec-value">100% on-device</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-stage">
+            <div class="phone-frame hero-phone-main">
+              <button class="phone-screen-btn" type="button" data-zoom="assets/home.png"
+                data-caption="Weekly Planner — Hybrid, Hourly, Lists, and Routine views in one workspace."
+                aria-label="Enlarge weekly planner screenshot">
+                <img src="assets/home.png" alt="Cadence weekly planner screen showing scheduled tasks and week switcher"
+                  width="768" height="1610" />
+              </button>
+            </div>
+            <div class="phone-frame hero-phone-float" aria-hidden="true">
+              <img src="assets/widget.png" alt="" width="768" height="1630" loading="eager" />
+            </div>
+            <div class="floating-note">
+              <span class="mono-tag">HOME WIDGET</span>
+              <p>Upcoming tasks &amp; quick add straight from your home screen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="mono-tag">WHAT YOU CAN DO</span>
+          <h2 class="section-title">Built for students.</h2>
+          <p class="section-sub">Everything needed to stay on top of classes, tasks, and tests without accounts, ads, or
+            cloud clutter.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <h3>Four weekly views</h3>
+            <p>Switch effortlessly between Hybrid, Hourly, Lists, and Routine views. Jump across weeks or focus on a
+              single day.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 11l3 3L22 4"></path>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+              </svg>
+            </div>
+            <h3>Actionable tasks</h3>
+            <p>Create all-day or timed tasks, tag them by context, and check off work straight from the planner.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+            </div>
+            <h3>Recurring routine grid</h3>
+            <p>Map classes once with course code, faculty, category, and color-coded sessions that repeat every week.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+            </div>
+            <h3>Class-test tracker</h3>
+            <p>Organize courses, add flexible CT slots, log scheduled or completed tests, and follow best-three
+              progress.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3>Progress analytics</h3>
+            <p>Review weekly, four-week, and term-level completion rates, class load summaries, and recent activity.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+              </svg>
+            </div>
+            <h3>Reminders &amp; widget</h3>
+            <p>Customize lead times with local Android notifications, plus exact Alarms &amp; reminders support when
+              granted.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Screenshot Preview -->
+    <section id="preview" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="mono-tag">INSIDE THE APP</span>
+          <h2 class="section-title">Take a look before you install.</h2>
+          <p class="section-sub">On-device captures showing sample tasks, routines, and CT records. Fresh installs start
+            completely clean.</p>
+        </div>
+
+        <div class="preview-layout">
+          <div class="preview-tabs" role="tablist" aria-label="App screenshots">
+            <button class="preview-tab is-active" type="button" role="tab" aria-selected="true"
+              data-src="assets/home.png" data-title="Weekly Planner"
+              data-desc="Focus on the current day or browse across the week. Switch between Hybrid, Hourly, Lists, and Routine modes."
+              data-alt="Cadence weekly planner view">
+              <span class="tab-index">01</span>
+              <span class="tab-body">
+                <strong>Weekly Planner</strong>
+                <small>Tasks &amp; routine overview</small>
+              </span>
+            </button>
+
+            <button class="preview-tab" type="button" role="tab" aria-selected="false"
+              data-src="assets/calendar-preview.png" data-title="Calendar Preview"
+              data-desc="Spot upcoming deadlines and busy days at a glance before diving into your daily schedule."
+              data-alt="Cadence calendar preview screen">
+              <span class="tab-index">02</span>
+              <span class="tab-body">
+                <strong>Calendar Preview</strong>
+                <small>Month &amp; date glance</small>
+              </span>
+            </button>
+
+            <button class="preview-tab" type="button" role="tab" aria-selected="false" data-src="assets/tasks.png"
+              data-title="All Tasks"
+              data-desc="Filter, review, and manage every open or completed task across the entire workspace."
+              data-alt="Cadence all tasks screen">
+              <span class="tab-index">03</span>
+              <span class="tab-body">
+                <strong>All Tasks</strong>
+                <small>Every task in one list</small>
+              </span>
+            </button>
+
+            <button class="preview-tab" type="button" role="tab" aria-selected="false" data-src="assets/ct-tracker.png"
+              data-title="CT Tracker"
+              data-desc="Track class tests by course, record scores, and follow your best-three progress automatically."
+              data-alt="Cadence class-test tracker screen">
+              <span class="tab-index">04</span>
+              <span class="tab-body">
+                <strong>CT Tracker</strong>
+                <small>Scores &amp; best-three</small>
+              </span>
+            </button>
+
+            <button class="preview-tab" type="button" role="tab" aria-selected="false" data-src="assets/analytics.png"
+              data-title="Progress Overview"
+              data-desc="See weekly, four-week, and term-level completion metrics alongside your recent activity."
+              data-alt="Cadence progress analytics screen">
+              <span class="tab-index">05</span>
+              <span class="tab-body">
+                <strong>Analytics</strong>
+                <small>Completion &amp; class load</small>
+              </span>
+            </button>
+
+            <button class="preview-tab" type="button" role="tab" aria-selected="false" data-src="assets/widget.png"
+              data-title="Home-Screen Widget"
+              data-desc="Peek at upcoming tasks, open Cadence, or jump straight into adding a task right from Android home."
+              data-alt="Cadence Android home-screen widget preview">
+              <span class="tab-index">06</span>
+              <span class="tab-body">
+                <strong>Android Widget</strong>
+                <small>At-a-glance home view</small>
+              </span>
+            </button>
+
+            <button class="preview-tab" type="button" role="tab" aria-selected="false" data-src="assets/settings.png"
+              data-title="Preferences"
+              data-desc="Tune theme, reminder lead times, time sync, and Android notification permissions from one place."
+              data-alt="Cadence settings and preferences screen">
+              <span class="tab-index">07</span>
+              <span class="tab-body">
+                <strong>Settings</strong>
+                <small>Reminders &amp; preferences</small>
+              </span>
+            </button>
+          </div>
+
+          <div class="preview-stage">
+            <div class="phone-frame preview-phone">
+              <button id="preview-zoom-btn" class="phone-screen-btn" type="button" aria-label="Zoom current screenshot">
+                <img id="preview-img" src="assets/home.png" alt="Cadence weekly planner view" width="768"
+                  height="1610" />
+              </button>
+            </div>
+            <div class="preview-caption">
+              <div>
+                <h3 id="preview-title">Weekly Planner</h3>
+                <p id="preview-desc">Focus on the current day or browse across the week. Switch between Hybrid, Hourly,
+                  Lists, and Routine modes.</p>
+              </div>
+              <div class="preview-controls">
+                <button id="prev-slide" class="icon-btn" type="button" aria-label="Previous screenshot">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                  </svg>
+                </button>
+                <span id="slide-counter" class="mono-counter">1 / 7</span>
+                <button id="next-slide" class="icon-btn" type="button" aria-label="Next screenshot">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download & Install -->
+    <section id="install" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="mono-tag">DOWNLOAD &amp; INSTALL</span>
+          <h2 class="section-title">Get Cadence on Android.</h2>
+          <p class="section-sub">Direct APK download. No app store account needed, no telemetry, no remote backend.</p>
+        </div>
+
+        <div class="download-card">
+          <div class="download-main">
+            <div class="download-info">
+              <div class="release-badges">
+                <span class="badge badge-primary" data-apk-version-badge>v1.0.0</span>
+                <span class="badge">GitHub Release</span>
+                <span class="badge" data-apk-size>6.45 MB</span>
+              </div>
+              <h3 data-apk-name>Cadence-v1.0.0.apk</h3>
+              <p class="download-note">
+                Built from the Capacitor Android project. Ideal for direct sideloading on Android devices. Tap below to
+                start the download immediately.
+              </p>
+            </div>
+
+            <div class="download-action">
+              <a class="btn btn-primary btn-lg btn-block" data-download-link
+                href="https://github.com/Nahid-iiqbal/Cadence/releases/download/v1.0.0/Cadence-v1.0.0.apk"
+                download="Cadence-v1.0.0.apk" rel="noopener">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download APK</span>
+              </a>
+              <a class="action-link" data-releases-link href="https://github.com/Nahid-iiqbal/Cadence/releases"
+                target="_blank" rel="noopener noreferrer">All GitHub Releases ↗</a>
+            </div>
+          </div>
+
+          <div class="install-steps">
+            <div class="step-item">
+              <span class="step-num">1</span>
+              <div>
+                <strong>Download the APK</strong>
+                <p>Save <code>Cadence-v1.0.0.apk</code> to your Android phone.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">2</span>
+              <div>
+                <strong>Allow install &amp; open</strong>
+                <p>Tap the file. If prompted, allow your browser or file manager to install unknown apps.</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">3</span>
+              <div>
+                <strong>Grant reminders &amp; add widget</strong>
+                <p>Enable notifications (and optional <em>Alarms &amp; reminders</em>) for precise alerts, then pin the
+                  widget from your home screen.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="privacy-strip">
+          <div class="privacy-item">
+            <strong>Local-first storage</strong>
+            <span>Tasks, routines, preferences, and CT scores stay on your device. No account or app backend is
+              required.</span>
+          </div>
+          <div class="privacy-item">
+            <strong>Device backup disabled</strong>
+            <span>Android app backup and transfer backup are turned off so your data stays private on your phone.</span>
+          </div>
+          <div class="privacy-item">
+            <strong>Optional time sync</strong>
+            <span>Online time synchronization may contact <code>timeapi.io</code>. Everything else works completely
+              offline.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark-wrap">
+          <img class="brand-mark logo-light" src="assets/cadence_logo.jpg" alt="" width="24" height="24" />
+          <img class="brand-mark logo-dark" src="assets/cadence_logo_dark.jpg" alt="" width="24" height="24" />
+        </span>
+        <span><strong>Cadence</strong> — A calmer way to plan the week.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#preview">Preview</a>
+        <a href="#install">Download</a>
+        <a data-github-link href="https://github.com/Nahid-iiqbal/Cadence" target="_blank"
+          rel="noopener noreferrer">GitHub</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true"
+    aria-label="Screenshot preview">
+    <button id="lightbox-close" class="icon-btn lightbox-close" type="button" aria-label="Close preview">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="Enlarged app screenshot" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
