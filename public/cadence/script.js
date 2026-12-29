@@ -3,7 +3,7 @@
 // ============================================================================
 const CONFIG = {
   githubUrl: 'https://github.com/Nahid-iiqbal/Cadence',
-  apkDownloadUrl: 'https://github.com/Nahid-iiqbal/Cadence/releases/download/v1.0.0/Cadence-v1.0.0.apk',
+  apkDownloadUrl: 'https://github.com/Nahid-iiqbal/Cadence/releases/download/v1.0.1/app-v1.0.1.apk',
 };
 
 (() => {
